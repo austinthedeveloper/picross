@@ -1,0 +1,16 @@
+{
+  "id": "panda",
+  "name": "Panda",
+  "colors": {
+    "k": "graphite",
+    "w": "white"
+  },
+  "layers": [
+    [".wwww.", ".wwww.", "kwwwwk", "kk..kk"],
+    [".wwww.", "kwwwwk", "kwwwwk", ".wwww."],
+    [".kkkk.", ".kkkk.", ".kkkk.", ".kkkk."],
+    ["......", ".wwww.", ".wwww.", ".wkkw."],
+    ["......", ".wwww.", ".wwww.", ".kwwk."],
+    ["......", ".k..k.", "......", "......"]
+  ]
+}

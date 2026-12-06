@@ -127,6 +127,29 @@
   padding-bottom: 12px;
 }
 
+/* The built toys, below the new ones: a star between, and the cards a little smaller. */
+.bk-built-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0 22px;
+  color: var(--gold);
+}
+
+.bk-built-divider::before,
+.bk-built-divider::after {
+  content: '';
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+}
+
+.bk-models.built {
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 14px;
+}
+
 .bk-card {
   position: relative;
   display: grid;
@@ -145,7 +168,11 @@
   box-shadow: 0 2px 0 var(--line);
 }
 
+/* Fitted inside the square, so a tall toy (the ice pop) doesn't stretch its card. */
 .bk-card canvas {
+  position: absolute;
+  inset: 0;
+  margin: auto;
   max-width: 76%;
   max-height: 76%;
   object-fit: contain;

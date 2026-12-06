@@ -1,0 +1,15 @@
+{
+  "id": "gator",
+  "name": "Crocodile",
+  "colors": {
+    "g": "green",
+    "k": "graphite",
+    "l": "leaf",
+    "w": "white"
+  },
+  "layers": [
+    [".gg..gg.", "gggggggg", "gggggggg", ".gg..gg."],
+    ["........", "wggllll.", "wggllll.", "........"],
+    ["........", ".k......", ".k......", "........"]
+  ]
+}

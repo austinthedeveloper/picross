@@ -1,0 +1,15 @@
+{
+  "id": "flying-saucer",
+  "name": "Flying saucer",
+  "colors": {
+    "h": "sky",
+    "s": "stone",
+    "y": "yellow"
+  },
+  "layers": [
+    [".ssss.", "ssssss", "ssssss", "ssssss", "ssssss", ".ssss."],
+    ["..yy..", ".ssss.", "yssssy", "yssssy", ".ssss.", "..yy.."],
+    ["......", "..hh..", ".hhhh.", ".hhhh.", "..hh..", "......"],
+    ["......", "......", "..hh..", "..hh..", "......", "......"]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "flamingo",
+  "name": "Flamingo",
+  "colors": {
+    "c": "coral",
+    "k": "graphite",
+    "p": "pink"
+  },
+  "layers": [
+    ["..pp..", "..pp.."],
+    ["...p..", "...p.."],
+    ["...p..", "...p.."],
+    ["..pppp", "..pccp"],
+    [".ppppp", ".ppccp"],
+    [".p....", ".p...."],
+    ["kpp...", "kkp..."],
+    ["ppp...", "ppp..."]
+  ]
+}

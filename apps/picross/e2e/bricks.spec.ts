@@ -60,8 +60,8 @@ test('the picker is big picture cards, with nothing to read', async ({ page }) =
   await page.goto('/#/bricks');
   await expect(page.getByRole('heading', { level: 1, name: 'Brick kids' })).toBeAttached();
   const cards = page.getByRole('navigation', { name: 'Models' }).getByRole('link');
-  // Its own 56 toys, the 10 smallest Cubed models and the trio's dog (src/bricks/models.ts).
-  await expect(cards).toHaveCount(67);
+  // Its own 76 toys, the 10 smallest Cubed models and the trio's dog (src/bricks/models.ts).
+  await expect(cards).toHaveCount(87);
   await expect(cards.first()).toHaveAccessibleName('Jack');
   await expectBig(cards.first());
   expect(await visibleText(page)).toEqual([]);
@@ -95,6 +95,13 @@ test('a whole build goes on the shelf, and plays its moment again', async ({ pag
   await expect(shelf.getByRole('link', { name: 'Jack' })).toBeVisible();
   await expect(page.locator('.bk-card[data-id="jack"] .bk-star')).toHaveCount(1);
   await expect(page.locator('.bk-card[data-id="car"] .bk-star')).toHaveCount(0);
+  // It moves below the new ones, so the next toy to build is first.
+  const models = page.getByRole('navigation', { name: 'Models' });
+  await expect(
+    models.getByRole('group', { name: 'New' }).getByRole('link').first(),
+  ).toHaveAccessibleName('Ice pop');
+  await expect(models.getByRole('group', { name: 'Built' }).getByRole('link')).toHaveCount(1);
+  await expect(models.getByRole('link')).toHaveCount(87);
 
   // Tapping it plays its moment.
   await shelf.getByRole('link', { name: 'Jack' }).click();

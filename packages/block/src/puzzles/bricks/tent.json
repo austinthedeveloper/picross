@@ -1,0 +1,13 @@
+{
+  "id": "tent",
+  "name": "Tent",
+  "colors": {
+    "k": "graphite",
+    "o": "orange"
+  },
+  "layers": [
+    ["oooooo", "oooooo", "oooooo", "ookkoo"],
+    [".oooo.", ".oooo.", ".oooo.", ".okko."],
+    ["..oo..", "..oo..", "..oo..", "..oo.."]
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "beach-ball",
+  "name": "Beach ball",
+  "colors": {
+    "b": "blue",
+    "r": "red",
+    "w": "white",
+    "y": "yellow"
+  },
+  "layers": [
+    [".yb.", "rybw", "rybw", ".yb."],
+    ["rybw", "rybw", "rybw", "rybw"],
+    ["rybw", "rybw", "rybw", "rybw"],
+    [".yb.", "rybw", "rybw", ".yb."]
+  ]
+}

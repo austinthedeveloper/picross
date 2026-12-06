@@ -35,8 +35,12 @@ and its view as `__brickView`.
 Every action is a tap, and nothing needs reading: no counts, no layers, no instructions.
 Words are only in the grown-ups' corner and for screen readers.
 
-1. **The picker** is a big picture card for each model, fewest bricks first. A model that's
-   been built wears a star. Above them is the **shelf**: every toy built so far.
+1. **The picker** is a big picture card for each model. The ones not built yet come first,
+   fewest bricks first, with a build left partway at the very front; the built ones wear a
+   star and move below them, past a star on a line, a little smaller, for building again.
+   So the next new toy is always at the top, and a child who's built the first ten
+   doesn't scroll past them (nothing to filter or switch: the order does it). Above them is
+   the **shelf**: every toy built so far.
 2. **A build** opens with the pop: the toy shows whole, then flies apart into a pile around
    the plate. The bottom layer's ghost fades in.
 3. **The tray** shows every kind of brick the layer still needs, as the build stage's
@@ -70,20 +74,23 @@ the main menu, which the kids' screens have no other link to.
 
 ## The models
 
-67 in all, fewest bricks first in the picker:
+87 in all, fewest bricks first in the picker:
 
-- **Its own 56** (`packages/block/src/puzzles/bricks/`, loaded by `bricks.ts`):
+- **Its own 76** (`packages/block/src/puzzles/bricks/`, loaded by `bricks.ts`):
   - animals: duck, hen, sheep, bunny, piglet, frog, honeybee, garden-snail, crab, whale,
     elephant, penguin, teddy, caterpillar, field-mouse, goldfish, box-turtle, dino, fox-cub,
-    pony, hoot-owl, lion, giraffe, ladybird, kitty and cow;
+    pony, hoot-owl, lion, giraffe, ladybird, kitty, cow, gator (the Crocodile), dolphin,
+    hedgehog, flamingo, butterfly, chick, panda and zebra;
   - things that go: airplane, tugboat, fire-truck, digger, train, bus, tractor, race-car,
-    helicopter, mini-sub, dump-truck, sky-balloon and space-rocket;
+    helicopter, mini-sub, dump-truck, sky-balloon, space-rocket, scooter, speedboat,
+    flying-saucer, cement-mixer and ice-cream-van;
   - things kids know: ice-pop, daisy-pot, rainbow, birthday-cake, cottage, apple-tree,
     ice-cream, carrot, watermelon, fairy-cake, light-tower, pumpkin, snow-buddy, berry,
-    brolly, toy-robot and toy-castle.
+    brolly, toy-robot, toy-castle, tent, pizza-slice, beach-ball, donut, toy-drum, crown
+    and present.
 
   Made for building, not nonograms: no hidden clues, and out of free play and the dailies.
-  Each is at most 8 cubes a side, five colors and 8 layers, and 7 to 34 bricks. Their ids
+  Each is at most 8 cubes a side, five colors and 8 layers, and 7 to 36 bricks. Their ids
   are their own, never a pack, story or trio id (`build/models.test.ts`), so some aren't
   their names (the Owl is `hoot-owl`, the Castle `toy-castle`). `buildModel` finds them, so
   `#/cubed/build/<id>` opens them too. They're toys, not puzzles: nothing offers them to

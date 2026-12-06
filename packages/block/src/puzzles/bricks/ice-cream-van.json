@@ -1,0 +1,20 @@
+{
+  "id": "ice-cream-van",
+  "name": "Ice cream van",
+  "colors": {
+    "h": "sky",
+    "k": "graphite",
+    "p": "pink",
+    "w": "white",
+    "y": "yellow"
+  },
+  "layers": [
+    [".k....k.", "........", "........", ".k....k."],
+    ["wwwwwwww", "wwwwwwww", "wwwwwwww", "wwwwwwww"],
+    ["pppppppp", "pppppppp", "pppppppp", "pppppppp"],
+    ["wwwwwwww", "hwwwwwww", "hwwwwwww", "wwhhhhww"],
+    ["wwwwwwww", "wwwwwwww", "wwwwwwww", "wwwwwwww"],
+    ["........", ".....y..", ".....y..", "........"],
+    ["........", "....pp..", "....pp..", "........"]
+  ]
+}

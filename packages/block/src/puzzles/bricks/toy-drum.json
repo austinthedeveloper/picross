@@ -1,0 +1,17 @@
+{
+  "id": "toy-drum",
+  "name": "Drum",
+  "colors": {
+    "n": "brown",
+    "r": "red",
+    "w": "white",
+    "y": "yellow"
+  },
+  "layers": [
+    [".rrrr.", "rrrrrr", "rrrrrr", "rrrrrr", "rrrrrr", ".rrrr."],
+    [".yyyy.", "yyyyyy", "yyyyyy", "yyyyyy", "yyyyyy", ".yyyy."],
+    [".rrrr.", "rrrrrr", "rrrrrr", "rrrrrr", "rrrrrr", ".rrrr."],
+    [".wwww.", "wwwwww", "wwwwww", "wwwwww", "wwwwww", ".wwww."],
+    ["......", "......", ".nn...", "...nn.", "......", "......"]
+  ]
+}

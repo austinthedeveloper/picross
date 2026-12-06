@@ -1,0 +1,13 @@
+{
+  "id": "pizza-slice",
+  "name": "Pizza",
+  "colors": {
+    "d": "wood",
+    "r": "red",
+    "y": "yellow"
+  },
+  "layers": [
+    ["dddddd", "yyyyyy", ".yyyy.", ".yyyy.", "..yy..", "..yy.."],
+    ["dddddd", "......", ".r..r.", "......", "..r...", "......"]
+  ]
+}
