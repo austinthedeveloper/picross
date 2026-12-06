@@ -1,0 +1,15 @@
+{
+  "id": "speedboat",
+  "name": "Speedboat",
+  "colors": {
+    "b": "blue",
+    "h": "sky",
+    "r": "red",
+    "w": "white"
+  },
+  "layers": [
+    ["...bbbbb", "..bbbbbb", "..bbbbbb", "...bbbbb"],
+    ["...wwwww", "wwwwwwww", "wwwwwwww", "...wwwww"],
+    ["........", "...hrr..", "...hrr..", "........"]
+  ]
+}

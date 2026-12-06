@@ -1,0 +1,16 @@
+{
+  "id": "chick",
+  "name": "Chick",
+  "colors": {
+    "k": "graphite",
+    "o": "orange",
+    "y": "yellow"
+  },
+  "layers": [
+    [".yy.", "yyyy", "yyyy", "oyyo"],
+    [".yy.", "yyyy", "yyyy", ".yy."],
+    [".yy.", "yyyy", "yyyy", "yyyy"],
+    [".yy.", "yyyy", "yyyy", "kook"],
+    ["....", ".yy.", ".yy.", "...."]
+  ]
+}

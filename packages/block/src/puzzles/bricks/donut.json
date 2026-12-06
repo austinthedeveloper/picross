@@ -1,0 +1,14 @@
+{
+  "id": "donut",
+  "name": "Donut",
+  "colors": {
+    "d": "wood",
+    "h": "sky",
+    "p": "pink",
+    "y": "yellow"
+  },
+  "layers": [
+    [".dddd.", "dddddd", "dd..dd", "dd..dd", "dddddd", ".dddd."],
+    [".pppp.", "pypphp", "pp..pp", "hp..yp", "ppyphp", ".pppp."]
+  ]
+}

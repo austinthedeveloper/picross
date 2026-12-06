@@ -5,8 +5,8 @@
 > the way: it's one game aimed at the youngest end, with bricks that turn themselves, and
 > the tray shows the whole layer, not one kind at a time (#254: choosing is part of the
 > fun). A brick snaps into a ghost tapped on or next to: snapping from a tap anywhere was
-> tried first, but then the spot didn't matter, and finding it is the game. It has 56
-> models of its own (#255, #257) besides the pack's ten smallest and the trio's dog, and a
+> tried first, but then the spot didn't matter, and finding it is the game. It has 76
+> models of its own (#255, #257 and more) besides the pack's ten smallest and the trio's dog, and a
 > route came first, as recommended. Each toy also has steps for building it in real bricks
 > ([bricks-real.md](bricks-real.md)). About half the models came apart in real bricks at
 > first; a real-bricks rule in the split and small model changes fixed all of Brick kids'

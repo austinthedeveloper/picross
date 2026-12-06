@@ -1,0 +1,14 @@
+{
+  "id": "present",
+  "name": "Present",
+  "colors": {
+    "r": "red",
+    "y": "yellow"
+  },
+  "layers": [
+    ["rryrr", "rryrr", "yyyyy", "rryrr", "rryrr"],
+    ["rryrr", "rryrr", "yyyyy", "rryrr", "rryrr"],
+    ["rryrr", "rryrr", "yyyyy", "rryrr", "rryrr"],
+    [".....", ".y.y.", "..y..", ".y.y.", "....."]
+  ]
+}

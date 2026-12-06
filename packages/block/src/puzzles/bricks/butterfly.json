@@ -1,0 +1,14 @@
+{
+  "id": "butterfly",
+  "name": "Butterfly",
+  "colors": {
+    "k": "graphite",
+    "p": "pink",
+    "u": "purple"
+  },
+  "layers": [
+    [".uu..uu.", "uuukkuuu", "uppkkppu", "uuukkuuu", ".uukkuu.", "..u..u.."],
+    ["........", "...kk...", ".p.kk.p.", "...kk...", "...kk...", "..k..k.."],
+    ["........", "........", "........", "........", "...kk...", "........"]
+  ]
+}

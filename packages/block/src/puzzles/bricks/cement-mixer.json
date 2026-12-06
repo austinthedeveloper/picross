@@ -1,0 +1,18 @@
+{
+  "id": "cement-mixer",
+  "name": "Cement mixer",
+  "colors": {
+    "h": "sky",
+    "k": "graphite",
+    "o": "orange",
+    "s": "stone",
+    "y": "yellow"
+  },
+  "layers": [
+    [".k...kk.", "........", "........", ".k...kk."],
+    ["yyyyyyyy", "yyyyyyyy", "yyyyyyyy", "yyyyyyyy"],
+    ["yy......", "yy.ssss.", "yy.ssss.", "yy......"],
+    ["yy.soss.", "hy.soss.", "hy.soss.", "yh.soss."],
+    ["yy......", "yy.ssss.", "yy.ssss.", "yy......"]
+  ]
+}

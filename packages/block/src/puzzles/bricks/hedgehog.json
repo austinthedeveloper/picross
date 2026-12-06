@@ -1,0 +1,15 @@
+{
+  "id": "hedgehog",
+  "name": "Hedgehog",
+  "colors": {
+    "c": "cream",
+    "k": "graphite",
+    "n": "brown"
+  },
+  "layers": [
+    [".nn.", "nnnn", "nnnn", "nnnn", "nccn", ".cc."],
+    [".nn.", "nnnn", "nnnn", "nnnn", "kcck", ".kk."],
+    ["....", ".nn.", "nnnn", "nnnn", ".nn.", "...."],
+    ["....", "....", ".nn.", ".nn.", "....", "...."]
+  ]
+}

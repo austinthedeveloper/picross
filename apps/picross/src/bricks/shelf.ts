@@ -68,6 +68,23 @@ export function putOnShelf(id: string, picture?: string): ShelfToy {
   return toy;
 }
 
+/**
+ * The picker's cards, in two runs, so a child who's built the first few doesn't scroll past
+ * them to find a new one: `next` is the toys not built yet, a build left partway first,
+ * then the rest in the models' order (fewest bricks first); `built` is every toy on the
+ * shelf, in the models' order, for building again.
+ */
+export function pickerOrder(models: readonly string[]): { next: string[]; built: string[] } {
+  const data = loadBricks();
+  const built = new Set(data.shelf.map((t) => t.id));
+  const next = models.filter((id) => !built.has(id));
+  const partway = next.filter((id) => (data.progress[id] ?? 0) > 0);
+  return {
+    next: [...partway, ...next.filter((id) => !partway.includes(id))],
+    built: models.filter((id) => built.has(id)),
+  };
+}
+
 /** The layer a build in progress is on, or 0. */
 export const savedLayer = (id: string): number => loadBricks().progress[id] ?? 0;
 

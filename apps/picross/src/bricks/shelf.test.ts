@@ -5,6 +5,7 @@ import {
   clearShelf,
   getShelf,
   isBuilt,
+  pickerOrder,
   putOnShelf,
   savedLayer,
   saveLayer,
@@ -63,6 +64,22 @@ describe('the shelf', () => {
       { id: 'jack', times: 1, picture: 'data:jack' },
     ]);
     expect(JSON.parse(localStorage.getItem(BRICKS_KEY)!).shelf).toHaveLength(2);
+  });
+
+  it('puts the toys not built yet first, a build left partway first of all', () => {
+    const models = ['jack', 'car', 'duck', 'dog', 'cow'];
+    expect(pickerOrder(models)).toEqual({ next: models, built: [] });
+    putOnShelf('car');
+    putOnShelf('jack');
+    saveLayer('dog', 2);
+    // A toy on the shelf being built again stays with the built ones.
+    saveLayer('jack', 1);
+    expect(pickerOrder(models)).toEqual({
+      next: ['dog', 'duck', 'cow'],
+      built: ['jack', 'car'],
+    });
+    clearShelf();
+    expect(pickerOrder(models)).toEqual({ next: models, built: [] });
   });
 
   it('reads a broken save as an empty one', () => {

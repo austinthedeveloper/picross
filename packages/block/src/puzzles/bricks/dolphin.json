@@ -1,0 +1,16 @@
+{
+  "id": "dolphin",
+  "name": "Dolphin",
+  "colors": {
+    "k": "graphite",
+    "s": "sky",
+    "w": "white"
+  },
+  "layers": [
+    ["..ssss..", "..wwww.."],
+    ["ssssssss", "ssssssss"],
+    [".sssssss", ".kssssss"],
+    ["...ss..s", "...ss..s"],
+    ["......ss", "......ss"]
+  ]
+}
